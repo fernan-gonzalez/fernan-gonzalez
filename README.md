@@ -5,5 +5,5 @@ Full-Stack Developer at Moon Ideas
 🧩 PHP (Yii) · Node · React · SQL · AWS  
 ⚡ serverless · websockets · e-commerce  
 🌐 built: [planitec.com.uy](https://planitec.com.uy)  
-📐 systems + mathematics
-💼 www.linkedin.com/in/fernán-gonzález-pereira-38b745299
+📐 systems + mathematics  
+💼 [linkedin.com/in/fernán-gonzález-pereira-38b745299](https://www.linkedin.com/in/fernán-gonzález-pereira-38b745299)
