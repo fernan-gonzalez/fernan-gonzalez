@@ -6,3 +6,4 @@ Full-Stack Developer at Moon Ideas
 ⚡ serverless · websockets · e-commerce  
 🌐 built: [planitec.com.uy](https://planitec.com.uy)  
 📐 systems + mathematics
+💼 www.linkedin.com/in/fernán-gonzález-pereira-38b745299
